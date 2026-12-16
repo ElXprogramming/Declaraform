@@ -131,7 +131,15 @@ python -m pip install tree-sitter==0.27.0 tree-sitter-javascript==0.25.0
 python docs/reverse-engineering/analyse.py
 ```
 
-The script generates the following files in the repository root:
+The command above assumes the repository root. From another directory,
+pass the absolute path to the script. It resolves client/src relative to
+its own location and leaves the application source untouched.
+
+Each run replaces four files in `docs/reverse-engineering/`. Check
+`git diff -- docs/reverse-engineering/` before committing regenerated files.
+Graphviz versions and fonts can affect PNG rendering.
+
+The generated files are:
 
 - architecture.png
 - architecture.dot
@@ -153,7 +161,10 @@ static import relationships.
 
 External libraries, styling resources, animation components and
 other supporting modules outside the selected scope are excluded
-from the dependency matrix.
+from the dependency matrix. In particular, `utils/polyfills.js` supplies
+runtime compatibility support. Its imports from `main` and
+`PdfPreviewCanvas` remain visible in `imports.csv`, but it is outside
+the 12 modules selected for the DSM and diagram.
 
 Tree-sitter reported parsing diagnostics involving ampersands in
 JSX display text. The affected locations were inspected and did
