@@ -1,0 +1,13 @@
+Importer,main,App,IndividualForm,GroupForm,PdfMerger,generatePdf,PdfPreviewCanvas,SignatureCanvas,useBrowserStorage,pdfStorage,security,constants
+main,0,1,0,0,0,0,0,0,1,0,1,0
+App,0,0,1,1,1,0,0,0,0,0,1,1
+IndividualForm,0,0,0,0,0,1,1,1,1,0,1,1
+GroupForm,0,0,0,0,0,1,1,1,1,0,1,1
+PdfMerger,0,0,0,0,0,1,1,0,0,1,1,0
+generatePdf,0,0,0,0,0,0,0,0,0,0,1,1
+PdfPreviewCanvas,0,0,0,0,0,0,0,0,0,0,1,0
+SignatureCanvas,0,0,0,0,0,0,0,0,0,0,1,0
+useBrowserStorage,0,0,0,0,0,0,0,0,0,0,1,1
+pdfStorage,0,0,0,0,0,0,0,0,0,0,1,0
+security,0,0,0,0,0,0,0,0,0,0,0,1
+constants,0,0,0,0,0,0,0,0,0,0,0,0
