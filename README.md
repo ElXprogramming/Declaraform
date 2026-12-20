@@ -372,6 +372,26 @@ VITE_FEEDBACK_ENDPOINT_URL=https://script.google.com/macros/s/<your-deployment-i
 
 ---
 
+## Releases
+
+| Release | Tag | Description |
+| :--- | :--- | :--- |
+| v1.0 | [`v1.0`](https://github.com/ElXprogramming/Declaraform/releases/tag/v1.0) | Initial legacy baseline (commit `3d24a31`). |
+| v2.0 | [`v2.0`](https://github.com/ElXprogramming/Declaraform/releases/tag/v2.0) | Evolved baseline. Implements CR-01 (compact group-member rows). |
+
+To build a specific release:
+
+```bash
+git clone https://github.com/ElXprogramming/Declaraform.git
+cd Declaraform
+git checkout v2.0        # or v1.0
+cd client && npm ci && npm run build && npm run preview
+```
+
+See [CHANGELOG.md](CHANGELOG.md) for details.
+
+---
+
 ## Author
 
 Created by **Eldion Ryan Godius**
