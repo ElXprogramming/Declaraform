@@ -6,7 +6,7 @@ All notable changes to Declaraform are recorded here. Each entry lists the appro
 Evolved baseline.
 
 ### Fixed
--group form page  two:members are [rinted on consecutive rows with no gaps from blank slots(CR-01).
+- Group form page two: members are printed on consecutive rows with no gaps from blank slots (CR-01).
 
 ## [1.0] – 2026-12-16
 Initial legacy baseline (commit 3d24a31): individual and group declaration forms, signature pad, live PDF preview and client-side PDF merger.
