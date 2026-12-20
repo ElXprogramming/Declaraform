@@ -201,8 +201,9 @@ export const generateGroupForm = async (rawFormData) => {
     // D. List of Group Members (Page 2 Table)
     const startY = 626;
     const rowHeight = 22;
-    //CR-01: position rows by the number of mebers printed so far,
-    //not by slot index, so blank slots no longer gaps.
+    
+    // CR-01: position rows by the number of members printed so far,
+    // not by slot index, so blank slots no longer leave gaps.
     let printedRow = 0;
     for (const member of formData.members) {
       if (!member.name && !member.matric) continue;
