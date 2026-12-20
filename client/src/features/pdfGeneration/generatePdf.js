@@ -201,13 +201,14 @@ export const generateGroupForm = async (rawFormData) => {
     // D. List of Group Members (Page 2 Table)
     const startY = 626;
     const rowHeight = 22;
-
+    //CR-01: position rows by the number of mebers printed so far,
+    //not by slot index, so blank slots no longer gaps.
     let printedRow = 0;
     for (const member of formData.members) {
       if (!member.name && !member.matric) continue;
 
       const currentY = startY - printedRow * rowHeight;
-      printedRow +=1;
+      printedRow += 1;
 
       secondPage.drawText(member.name, { x: 50, y: currentY, size: 10 });
       secondPage.drawText(member.matric, { x: 265, y: currentY, size: 10 });
