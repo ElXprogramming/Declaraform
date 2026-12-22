@@ -5,6 +5,9 @@ All notable changes to Declaraform are recorded here. Each entry lists the appro
 ## [2.0] – 2026-12-22
 Evolved baseline.
 
+### Fixed
+- Group form page two: members are printed on consecutive rows with no gaps from blank slots (CR-01).
+
 ### Added
 - README "Releases" section with links and build commands for each baseline.
 
