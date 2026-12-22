@@ -6,8 +6,8 @@ All notable changes to Declaraform are recorded here. Each entry lists the appro
 Evolved baseline.
 
 ### Fixed
-- Group form page two: members are printed on consecutive rows with no gaps from blank slots (CR-01).
-
+- Group form page two: members are printed on consecutive rows with no gaps from blank slots (CR-01, PR #3).
+  
 ### Added
 - README "Releases" section with links and build commands for each baseline.
 
